@@ -20,3 +20,12 @@ Ingeniero Industrial con más de 15 años de experiencia liderando operaciones, 
 
 #### Análisis Filtrado por Estado Principal — São Paulo (SP)
 ![Dashboard Olist SP](./dashboard_olist_sp.png)
+---
+
+### 📊 Proyecto 2: Dashboard Comercial y Control de Ventas en Excel Avanzado
+* **Objetivo:** Monitorear en tiempo real las ventas totales ($2,03M), unidades desplazadas (2.694) y participación por tienda, vendedor y categoría de producto.
+* **Herramientas:** Microsoft Excel (Tablas Dinámicas, Gráficos Dinámicos, Segmentadores de Datos y Escala de Tiempo).
+* **Hallazgo Clave:** Identificación de las tiendas con mayor facturación (Tienda E y Tienda D) y análisis de Pareto de los productos estrella frente a los de baja rotación.
+
+#### Vista del Tablero Interactivo (Excel)
+![Dashboard Ventas Excel](./dashboard_excel.png)
